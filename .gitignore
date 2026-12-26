@@ -1,0 +1,7 @@
+*.raw
+*.so
+/black_hole
+/black-hole.png
+t[0-9]*.png
+tmp.mp4
+__pycache__/
